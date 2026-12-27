@@ -29,14 +29,4 @@ CI (`.github/workflows/ci.yml`) runs `npm install`, `npm run lint`, `npm test` o
 - Route params arrive as strings; convert ids with `Number(req.params.id)` before calling the store.
 - New resources get their own file in `routes/` and a matching `app.use("/<resource>", ...)` line in `server.js`.
 - Tests use `node:test` and `supertest`, not Jest or Mocha.
-
-## Working with me
-
-- I'm new to coding (coming from vibecoding). Before changing any file, explain in plain language what you'll change and why.
-- After running a command, briefly explain what the output means.
-- Define technical terms the first time you use them.
-
-## Scope
-
-- Don't modify app code (`server.js`, `routes/`, `db/`) unless I explicitly ask. This repo is for practicing Claude Code setup, not changing the app.
-- After any change, run `npm test` and `npm run lint` and show me whether they pass.
+- After any code change, run `npm test` and `npm run lint` and report whether they pass.
